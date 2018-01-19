@@ -58,6 +58,6 @@ Additional File Names May Include: util.py[utilities], conn.py[connection], mesh
 **Posted By: Bryan**
 
 
-## Update Template (Do Not Delete)
+## Update Template (Do Not Delete, Just Copy)
 Post Text
 **Posted By: NAME**
