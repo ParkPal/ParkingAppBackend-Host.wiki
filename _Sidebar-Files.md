@@ -1,1 +1,0 @@
-These are the files in the package, with descriptions of their purposes.
