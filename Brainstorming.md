@@ -5,6 +5,7 @@ Created this flowchart to guide development:
 ![https://i.imgur.com/mwCjSc5.png?1](https://i.imgur.com/mwCjSc5.png?1)
 Also typed up the following:
 Objects for Host Node:
+
 SPACE:
 
 	-	id	:	INTEGER	[unique ID that identifies the parking space]
