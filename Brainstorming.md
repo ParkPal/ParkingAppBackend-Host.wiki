@@ -26,28 +26,33 @@ LOT:
 
 Functions for Host Node Software:
 
--readConfig() [See below]
+`-readConfig() [See below]`
 
--initConn() [Initialize Control Server Connection]
+`-initConn() [Initialize Control Server Connection]`
 
--initDB() [Check that DB exists, or create and notify]
+`-initDB() [Check that DB exists, or create and notify]`
 
--confirmConn() [Return true if connection is active, else false]
-
-
--dbAdd(SPACE) : bool
-
--dbUpdate(SPACE) : bool
-
--dbCheck(SPACE) : bool
-
--dbDelete(SPACE) : bool
+`-confirmConn() [Return true if connection is active, else false]`
 
 
-Config File Setup:
-- CONTROL_SERVER: IP/DOMAIN-NAME
-- UPDATE_FREQ: TIME (in seconds) 
-- MAX_NODES: INTEGER
+
+`-dbAdd(SPACE) : bool`
+
+`-dbUpdate(SPACE) : bool`
+
+`-dbCheck(SPACE) : bool`
+
+`-dbDelete(SPACE) : bool`
+
+
+`Config File Setup:`
+
+`- CONTROL_SERVER: IP/DOMAIN-NAME`
+
+`- UPDATE_FREQ: TIME (in seconds) `
+
+`- MAX_NODES: INTEGER`
+
 **Posted By: Bryan**
 
 
