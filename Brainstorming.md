@@ -8,8 +8,11 @@ Objects for Host Node:
 
 SPACE:
 `id	:	INTEGER	[unique ID that identifies the parking space]`
+
 `used	:	BOOL	[boolean value that represents if the spot IS occupied]`
+
 `active	:	BOOL	[boolean value that represents if the spot CAN BE occupied]`
+
 Functions
 -GETTERS (for debug only?)
 -SETTERS (for debug only?)
