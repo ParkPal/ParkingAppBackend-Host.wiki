@@ -45,7 +45,7 @@ Functions for Host Node Software:
 `-dbDelete(SPACE) : bool`
 
 
-`Config File Setup:`
+Config File:
 
 `- CONTROL_SERVER: IP/DOMAIN-NAME`
 
