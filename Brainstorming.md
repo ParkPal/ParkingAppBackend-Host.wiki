@@ -53,6 +53,8 @@ Config File:
 
 `- MAX_NODES: INTEGER`
 
+Additional File Names May Include: util.py[utilities], conn.py[connection], mesh.py[mesh-connection], etc...
+
 **Posted By: Bryan**
 
 
