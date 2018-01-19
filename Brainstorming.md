@@ -25,15 +25,21 @@ LOT:
 Functions for Host Node Software:
 
 -readConfig() [See below]
+
 -initConn() [Initialize Control Server Connection]
+
 -initDB() [Check that DB exists, or create and notify]
+
 -confirmConn() [Return true if connection is active, else false]
 
--dbAdd(SPACE) : bool
--dbUpdate(SPACE) : bool
--dbCheck(SPACE) : bool
--dbDelete(SPACE) : bool
 
+-dbAdd(SPACE) : bool
+
+-dbUpdate(SPACE) : bool
+
+-dbCheck(SPACE) : bool
+
+-dbDelete(SPACE) : bool
 
 
 Config File Setup:
