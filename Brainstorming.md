@@ -6,7 +6,8 @@ Created this flowchart to guide development:
 Also typed up the following:
 Objects for Host Node:
 SPACE:
-	-	id		:	INTEGER	[unique ID that identifies the parking space]
+
+	-	id	:	INTEGER	[unique ID that identifies the parking space]
 
 	-	used	:	BOOL	[boolean value that represents if the spot IS occupied]
 
@@ -21,7 +22,7 @@ SPACE:
 	
 LOT:
 
-	-	id		:	INTEGER			[unique ID that identifies the parking lot]
+	-	id	:	INTEGER			[unique ID that identifies the parking lot]
 
 	-	spaces	:	Array<INTEGER>	[list of the spaces in this lot (listed according to SPACE.id)]
 
