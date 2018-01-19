@@ -7,6 +7,7 @@ Also typed up the following:
 Objects for Host Node:
 
 SPACE:
+
 '''
 
 -id	:	INTEGER	[unique ID that identifies the parking space]
@@ -17,6 +18,7 @@ Functions
 -SETTERS (for debug only?)
 
 '''
+
 LOT:
 
 	-	id	:	INTEGER			[unique ID that identifies the parking lot]
