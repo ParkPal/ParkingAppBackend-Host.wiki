@@ -13,7 +13,7 @@ used	:	BOOL	[boolean value that represents if the spot IS occupied]
 active	:	BOOL	[boolean value that represents if the spot CAN BE occupied]
 _Functions_
 -GETTERS (for debug only?)
--SETTERS (for debug only?)'
+-SETTERS (for debug only?)
 '''
 LOT:
 
