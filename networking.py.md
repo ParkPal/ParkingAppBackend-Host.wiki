@@ -6,12 +6,15 @@ _servers or mesh networks._
 
 # class NetworkConnection:
 
+**Variables:**
+
 s = None
 
 conn_hostname = ""
 
 conn_port = ""
 
+**Functions:**
 
 def __init__(self, url, port):
 
