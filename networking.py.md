@@ -4,7 +4,7 @@ _create a connection to one or multiple management_
 _servers or mesh networks._
 
 
-class NetworkConnection:
+# class NetworkConnection:
 
 s = None
 
@@ -26,9 +26,9 @@ def set_url(self, url):
 def get_port(self):
 
 def set_port(self, port):
-        
 
-**class MeshConnection(NetworkConnection)**
+
+class MeshConnection(NetworkConnection)
 > This class is a wrapper around NetworkConnection that optimizes it for receiving data from clients.
 
 def init_conn(self):
@@ -40,7 +40,7 @@ def recieve_object(self, conn):
 def req_update(self, node):
     
 
-**class WebConnection(NetworkConnection):**
+class WebConnection(NetworkConnection):
 > This class is a wrapper around NetworkConnection that optimizes it for transmitting data to a server.
 
 def init_conn(self):
