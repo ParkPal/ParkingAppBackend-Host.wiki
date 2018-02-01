@@ -1,10 +1,8 @@
-This file defines the NetworkConnection class.
+_This file defines the NetworkConnection class._
+_This object can be instantiated in order to_
+_create a connection to one or multiple management_
+_servers or mesh networks._
 
-"""
-This class defines an object that can be instantiated
-in order to create a connection to one or multiple
-management servers or mesh networks.
-"""
 
 class NetworkConnection:
 
